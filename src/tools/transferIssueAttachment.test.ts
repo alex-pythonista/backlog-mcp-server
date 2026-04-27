@@ -1,7 +1,8 @@
 import { transferIssueAttachmentTool } from './transferIssueAttachment.js';
-import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, afterEach } from 'vitest';
 import type { Backlog } from 'backlog-js';
 import { createTranslationHelper } from '../createTranslationHelper.js';
+import { Buffer } from 'node:buffer';
 import { PassThrough } from 'stream';
 import * as http from 'node:http';
 import type { AddressInfo } from 'node:net';
